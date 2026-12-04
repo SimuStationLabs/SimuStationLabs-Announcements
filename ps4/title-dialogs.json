@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "dialogs": [
+    {
+      "id": "example-update-650",
+      "tag": "UPDATE",
+      "title": "New version available",
+      "message": "A new version of PS4 Simulator is ready.\n\nUpdate to get the latest fixes and features.",
+      "buttons": [
+        { "label": "Update", "action": "store" },
+        { "label": "Later", "action": "close", "icon": "back" }
+      ],
+      "maxVersion": "6.5.2",
+      "platform": "android",
+      "show": "once",
+      "priority": 10
+    },
+    {
+      "id": "example-news-1",
+      "tag": "NEWS",
+      "title": "Welcome",
+      "message": "Thanks for playing! Follow us for news.",
+      "show": "once",
+      "priority": 0
+    }
+  ]
+}
