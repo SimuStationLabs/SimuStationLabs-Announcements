@@ -5,13 +5,13 @@
       "id": "promo-psx5",
       "tag": "NEW",
       "title": "Introducing PSX5",
-      "message": "PSX5 is our new PS5-style simulator, out now.\n\nNew home screen, controller support and more. Free on Google Play.",
+      "message": "PSX5 is our new PS5 simulator, out now.\n\nNew home screen, controller support and more. Free on Google Play.",
       "buttons": [
         { "label": "Get it free", "action": "url:market://details?id=com.simustationlabs.psx5", "icon": "gamepad" },
         { "label": "Not now", "action": "close", "icon": "back" }
       ],
       "platform": "any",
-      "show": "once",
+      "show": "always",
       "priority": 5,
       "end": "2027-01-31T23:59:59Z"
     }
