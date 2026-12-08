@@ -10,7 +10,7 @@
         { "label": "Get it free", "action": "url:market://details?id=com.simustationlabs.psx5", "icon": "gamepad" },
         { "label": "Not now", "action": "close", "icon": "back" }
       ],
-      "platform": "android",
+      "platform": "any",
       "show": "once",
       "priority": 5,
       "end": "2027-01-31T23:59:59Z"
